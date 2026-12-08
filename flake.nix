@@ -1,7 +1,7 @@
 {
   description = "My personal config files for my daily environment, configured for Steam Deck. Now with flakes!";
 
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable-small";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
   inputs.flake-parts.url = "github:hercules-ci/flake-parts";
   inputs.sops-nix = {
     url = "github:Mic92/sops-nix";
@@ -32,7 +32,7 @@
   };
   inputs.paisa.url = "github:Ninlives/paisa";
   inputs.minegrub-theme.url = "github:Lxtharia/minegrub-theme";
-  inputs.windows.url = "github:YohakuSama/Windows-11-KDE-Theme";
+  inputs.windows.url = "github:Ninlives/Windows-11-KDE-Theme";
 
   outputs = {
     self,

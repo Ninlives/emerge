@@ -27,6 +27,7 @@ in {
       config = import ../pkg/config.nix {inherit lib;};
     };
     _module.args.pkgs = config.legacyPackages;
+    packages = inputs'.windows.packages;
   };
 
   flake.droidPackages = withSystem "x86_64-linux" ({
