@@ -17,5 +17,5 @@
   home.file.".mozilla/firefox/zero/user.js".text = nixosConfig.lib.firefox.mkUserJs {
     "browser.startup.page" = 3;
   };
-  home.file.".mozilla/firefox/zero/chrome/userChrome.css".source = "${pkgs.firefox-extra.csshacks}/chrome/autohide_bookmarks_and_main_toolbars.css";
+  # home.file.".mozilla/firefox/zero/chrome/userChrome.css".source = "${pkgs.firefox-extra.csshacks}/chrome/autohide_bookmarks_and_main_toolbars.css";
 }

@@ -1,6 +1,7 @@
 {
   lib,
   pkgs,
+  config,
   inputs,
   ...
 }:
@@ -44,6 +45,13 @@ in {
     {
       src = /Data/ca-anchors;
       dst = /etc/ssl/ca-anchors;
+    }
+  ];
+
+  revive.specifications.user.boxes = [
+    {
+      src = /Programs/wireplumber;
+      dst = "${config.profile.user.home}/.local/state/wireplumber";
     }
   ];
 }

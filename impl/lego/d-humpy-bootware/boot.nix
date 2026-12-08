@@ -5,4 +5,5 @@
   boot.loader.grub.device = "nodev";
 
   boot.kernelPackages = pkgs.linuxPackages_latest;
+  boot.kernelParams = ["console=ttyS0" "console=tty0"];
 }

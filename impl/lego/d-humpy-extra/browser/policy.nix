@@ -1,4 +1,4 @@
-{inputs, ...}: let
+{inputs, config, ...}: let
   dp = inputs.values.secret;
 in {
   programs.firefox.policies = {
@@ -22,6 +22,7 @@ in {
       renew_lifetime = "7d";
       forwardable = true;
       rdns = false;
+      default_ccache_name = "DIR:${config.revive.specifications.user.seal}/Data/krb5/%{uid}";
     };
   };
 }

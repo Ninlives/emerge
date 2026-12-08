@@ -21,8 +21,6 @@ with self.mod; let
     impl.lego.m-meta
     impl.lego.m-baseline
     impl.lego.m-browser
-    impl.lego.m-gnome-basic
-    impl.lego.m-gnome-local
     impl.lego.m-gui
     impl.lego.m-proxy
     impl.lego.m-security
@@ -39,6 +37,13 @@ with self.mod; let
       };
     })
   ];
+
+  desktop-modules = baseModules ++ [
+    impl.lego.m-gnome
+    impl.lego.m-extra
+    impl.lego.m-physical
+  ];
+
 in {
   flake.nixosConfigurations.lego = withSystem "x86_64-linux" ({
     inputs',
@@ -49,17 +54,15 @@ in {
       inherit system;
       specialArgs = {inherit fn self inputs inputs';};
       modules =
-        baseModules
+        desktop-modules
         ++ [
           # impl.lego.dns
-          impl.lego.m-extra
-          impl.lego.m-physical
           impl.lego.d-jovian-hardware
           impl.lego.d-jovian-extra-private
           {
             specialisation.institute = {
               inheritParentConfig = false;
-              configuration.imports = baseModules ++ [impl.lego.m-physical impl.lego.d-jovian-hardware impl.lego.d-jovian-extra-work];
+              configuration.imports = desktop-modules ++ [impl.lego.d-jovian-hardware impl.lego.d-jovian-extra-work];
             };
           }
         ];
@@ -74,28 +77,10 @@ in {
       inherit system;
       specialArgs = {inherit fn self inputs inputs';};
       modules =
-        baseModules
+        desktop-modules
         ++ [
-          impl.lego.m-extra
-          impl.lego.m-physical
           impl.lego.d-desktop-hardware
           impl.lego.d-desktop-extra
-        ];
-    });
-
-  flake.nixosConfigurations.deco = withSystem "aarch64-linux" ({
-    inputs',
-    system,
-    ...
-  }:
-    nixpkgs.lib.nixosSystem {
-      inherit system;
-      specialArgs = {inherit fn self inputs inputs';};
-      modules =
-        baseModules
-        ++ [
-          impl.lego.d-humpy-bootware
-          impl.lego.d-humpy-extra
         ];
     });
 
@@ -117,4 +102,21 @@ in {
           ];
         })];
     }).config.system.build.isoImage);
+
+  flake.nixosConfigurations.deco = withSystem "aarch64-linux" ({
+    inputs',
+    system,
+    ...
+  }:
+    nixpkgs.lib.nixosSystem {
+      inherit system;
+      specialArgs = {inherit fn self inputs inputs';};
+      modules =
+        baseModules
+        ++ [
+          impl.lego.m-kde
+          impl.lego.d-humpy-bootware
+          impl.lego.d-humpy-extra
+        ];
+    });
 }

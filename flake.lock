@@ -369,6 +369,22 @@
         "type": "github"
       }
     },
+    "nixpkgs_11": {
+      "locked": {
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs_2": {
       "locked": {
         "lastModified": 1795761588,
@@ -571,7 +587,8 @@
         "sops-nix": "sops-nix",
         "terranix": "terranix",
         "terrasops": "terrasops",
-        "values": "values"
+        "values": "values",
+        "windows": "windows"
       }
     },
     "rust-overlay": {
@@ -731,6 +748,24 @@
       "original": {
         "owner": "Ninlives",
         "repo": "values",
+        "type": "github"
+      }
+    },
+    "windows": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_11"
+      },
+      "locked": {
+        "lastModified": 1796181565,
+        "narHash": "sha256-OCspHy/yRmX45ehmC3ox8ex/PpD0vBSYijNztx/+xe8=",
+        "owner": "YohakuSama",
+        "repo": "Windows-11-KDE-Theme",
+        "rev": "45ad28e2601241835fbe0de6668e12972f2cf7f7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "YohakuSama",
+        "repo": "Windows-11-KDE-Theme",
         "type": "github"
       }
     }

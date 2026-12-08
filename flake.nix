@@ -32,6 +32,7 @@
   };
   inputs.paisa.url = "github:Ninlives/paisa";
   inputs.minegrub-theme.url = "github:Lxtharia/minegrub-theme";
+  inputs.windows.url = "github:YohakuSama/Windows-11-KDE-Theme";
 
   outputs = {
     self,
