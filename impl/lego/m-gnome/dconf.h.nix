@@ -43,11 +43,6 @@ in
         "/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0/"
         "/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom1/"
       ];
-      "org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0" = {
-        binding = "F10";
-        command = "drop-down-kitty";
-        name = "Terminal";
-      };
 
       "org/gnome/desktop/wm/keybindings" = {
         switch-input-source = ["<Shift>space"];

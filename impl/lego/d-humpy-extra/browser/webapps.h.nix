@@ -8,7 +8,7 @@
         url = "https://statics.teams.cdn.office.net/hashed/favicon/prod/favicon-512x512-8d51633.png";
         sha256 = "sha256-yUD/fwH5oegOXhJ+nnclZHJiOVXI+dCdmrAj6USovbI=";
       };
-      exec = ''${chromium}/bin/chromium --app="https://teams.microsoft.com" %U'';
+      exec = ''${chromium}/bin/chromium --app="https://teams.cloud.microsoft" %U'';
     })
   ];
   persistent.boxes = [

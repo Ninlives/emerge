@@ -32,7 +32,7 @@
   };
   inputs.paisa.url = "github:Ninlives/paisa";
   inputs.minegrub-theme.url = "github:Lxtharia/minegrub-theme";
-  inputs.windows.url = "github:Ninlives/Windows-11-KDE-Theme";
+  inputs.win98ply.url = "github:nilp0inter/plymouth-theme-win98se-inspired-nixos-theme";
 
   outputs = {
     self,

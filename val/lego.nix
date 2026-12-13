@@ -114,7 +114,7 @@ in {
       modules =
         baseModules
         ++ [
-          impl.lego.m-kde
+          impl.lego.m-xfce
           impl.lego.d-humpy-bootware
           impl.lego.d-humpy-extra
         ];

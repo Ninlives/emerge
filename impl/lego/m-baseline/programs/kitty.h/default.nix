@@ -1,8 +1,8 @@
 {pkgs, ...}: let
-  inherit (pkgs) callPackage page;
+  inherit (pkgs) page;
 in {
   imports = [./extra-config.nix];
-  home.packages = [(callPackage ./drop-down-kitty.nix {}) page];
+  home.packages = [page];
   programs = {
     kitty = {
       enable = true;
@@ -10,8 +10,6 @@ in {
         include = "${./gruvbox.conf}";
 
         font_size = 12;
-        # Make tdrop work, until an alternative on wayland is found
-        linux_display_server = "x11";
 
         disable_ligatures = "always";
         cursor_shape = "underline";

@@ -588,7 +588,7 @@
         "terranix": "terranix",
         "terrasops": "terrasops",
         "values": "values",
-        "windows": "windows"
+        "win98ply": "win98ply"
       }
     },
     "rust-overlay": {
@@ -751,21 +751,21 @@
         "type": "github"
       }
     },
-    "windows": {
+    "win98ply": {
       "inputs": {
         "nixpkgs": "nixpkgs_11"
       },
       "locked": {
-        "lastModified": 1796747571,
-        "narHash": "sha256-2CHMcyhYZn4JqAzC3RD917UaqyNRQNuK/CK3yQXDXaU=",
-        "owner": "Ninlives",
-        "repo": "Windows-11-KDE-Theme",
-        "rev": "6b2c8803097f7e4ff00875a02842c28e77f9b45b",
+        "lastModified": 1786831690,
+        "narHash": "sha256-9ZGEWz06X7t0jv3MMyUdUJ+issyDuAd69ZphDJ94FPA=",
+        "owner": "nilp0inter",
+        "repo": "plymouth-theme-win98se-inspired-nixos-theme",
+        "rev": "7c64b9ec51282478661c07469d4dc28b53d0f6f2",
         "type": "github"
       },
       "original": {
-        "owner": "Ninlives",
-        "repo": "Windows-11-KDE-Theme",
+        "owner": "nilp0inter",
+        "repo": "plymouth-theme-win98se-inspired-nixos-theme",
         "type": "github"
       }
     }
